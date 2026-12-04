@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Noé OBAME DJIVO
+title: Noé-OBAME-DJIVO
 parent: Journal de bord
 has_children: true
 ---
